@@ -1,0 +1,2 @@
+# CuldceptBeginsExpansionMod
+カルドセプトビギンズを拡張する非公式Mod 主な機能:ランクマッチの追加
